@@ -1,0 +1,1 @@
+const autosPush = ["Mazda", "Toyota"]; autosPush.push("Chevrolet"); console.log(autosPush);

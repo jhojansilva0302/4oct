@@ -1,0 +1,1 @@
+const coloresPush = ["Rojo"]; coloresPush.push("Verde", "Azul"); console.log(coloresPush);

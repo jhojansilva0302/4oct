@@ -1,0 +1,1 @@
+const animalesPush = []; animalesPush.push("Perro", "Gato", "Caballo"); console.log(animalesPush);

@@ -1,0 +1,1 @@
+const comidasPush = ["Arepa"]; comidasPush.push("Sopa", "Tamal"); console.log(comidasPush);

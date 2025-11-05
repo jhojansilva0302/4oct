@@ -1,0 +1,1 @@
+const animalesShift = ["Perro", "Gato", "Conejo", "Loro"]; animalesShift.shift(); console.log(animalesShift);

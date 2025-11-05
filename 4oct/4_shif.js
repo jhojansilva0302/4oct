@@ -1,0 +1,1 @@
+const comidasShift = ["Arepa", "Sopa", "Empanada"]; comidasShift.shift(); console.log(comidasShift);

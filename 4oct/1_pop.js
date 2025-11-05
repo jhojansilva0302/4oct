@@ -1,0 +1,1 @@
+const frutasPop = ["Manzana", "Pera", "Uva"]; frutasPop.pop(); console.log(frutasPop);

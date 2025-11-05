@@ -1,0 +1,1 @@
+const animalesPop = ["Perro", "Gato", "Conejo", "Loro"]; animalesPop.pop(); console.log(animalesPop);

@@ -1,0 +1,1 @@
+const autosPop = ["Mazda", "Toyota", "Ford"]; autosPop.pop(); console.log(autosPop);

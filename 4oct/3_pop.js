@@ -1,0 +1,1 @@
+const coloresPop = ["Rojo", "Verde", "Azul"]; coloresPop.pop(); console.log(coloresPop);

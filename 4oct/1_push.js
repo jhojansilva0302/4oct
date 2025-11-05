@@ -1,0 +1,1 @@
+const frutasPush = ["manzana", "pera"]; frutasPush.push("uva"); console.log(frutasPush);

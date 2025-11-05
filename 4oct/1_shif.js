@@ -1,0 +1,1 @@
+const frutasShift = ["Manzana", "Pera", "Uva"]; frutasShift.shift(); console.log(frutasShift);
